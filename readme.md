@@ -163,6 +163,7 @@
 * [The Manifest](https://manifest.fm/) - A podcast all about package management
 * [ThoughtWorks](https://www.thoughtworks.com/search?q=podcast&c=sitewide) - A community of passionate individuals whose purpose is to revolutionize software design, creation and delivery, while advocating for positive social change.
 * [Turing Incomplete](http://turing.cool/) - A Podcast About Programming
+* [Awesome Developer Podcasts](https://github.com/Infrasity-Labs/awesome-developer-podcasts): A community-curated directory of top podcasts for software engineers, developer advocates, and tech founders.
 
 #### Programming Languages
 
